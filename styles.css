@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  background-color: #f5fae1;
+}
+
+h1 {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  text-transform: capitalize;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+p {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.starting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  height: 200px;
+  width: 90%;
+}
+
+.starting img {
+  border-radius: 15px;
+   width: 40%;
+  box-shadow: 0 0 20px red, -0 -0 20px red;
+}
+
+button {
+  padding: 10px 35px;
+  border-radius: 15px;
+  border: 0;
+  background-color: brown;
+  text-transform: capitalize;
+  color: white;
+  font-size: 18px;
+  width: 40%;
+  transition: 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: red;
+}
+
+.play {
+  text-align: center;
+}
+
+.play .choices img {
+  height: 200px;
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 0 5px red;
+  margin-left: 10px;
+}
+.play .choices img:hover {
+  box-shadow: 0 0 5px blue;
+}
+
+.play button {
+  margin-top: 20px;
+}
+
+.pPlayer {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.none {
+  display: none;
+}
